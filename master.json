@@ -30,7 +30,7 @@
     {
       "id": "place_search_gb",
       "title": "Place search (GB postcodes & places)",
-      "version": "2026-11-01",
+      "version": "2026-11-01b",
       "url": "https://github.com/standardgitaccount/TSR/releases/download/search-2026-11-01/place_search_gb.enc",
       "sizeMb": 45
     },
